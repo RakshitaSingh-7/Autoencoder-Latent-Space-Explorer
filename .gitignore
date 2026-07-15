@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Dataset (downloaded automatically by torchvision)
+data/
+
+# Trained model weights
+models/
+models_cnn/
+
+# Generated outputs 
+outputs/
+outputs_cnn/
+
+# Jupyter
+.ipynb_checkpoints/
